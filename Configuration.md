@@ -23,3 +23,8 @@ logging:
 ```
 
 ## Customizing Log Formats
+
+You can customize the log formats using the format section of config.yml. For example, to change the join message format:
+```yaml
+join_format: "[{time}] Welcome {player} to the server!"
+```
