@@ -28,3 +28,13 @@ You can customize the log formats using the format section of config.yml. For ex
 ```yaml
 join_format: "[{time}] Welcome {player} to the server!"
 ```
+
+```yaml
+
+### 4. API Integration
+
+**Title**: API Integration
+
+**Content**:
+
+```
