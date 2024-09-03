@@ -20,3 +20,6 @@ logging:
     log_quit: true    # Log player quits
     log_chat: true    # Log chat messages
     log_commands: true  # Log player commands
+```
+
+## Customizing Log Formats
