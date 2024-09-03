@@ -8,7 +8,7 @@ depend: [HTGLoggers]
 
 ## Example Usage
 To log a custom event, you can call the LogEvent from your plugin:
-```yaml
+```java
 import org.bukkit.Bukkit;
 import pl.htgmc.htgloggers.events.LogEvent;
 
