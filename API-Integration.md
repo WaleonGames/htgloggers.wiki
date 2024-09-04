@@ -17,12 +17,3 @@ Bukkit.getServer().getPluginManager().callEvent(new LogEvent("Custom event messa
 ```
 
 For more advanced integration, see the [Events and Listeners](https://github.com/WaleonGames/htgloggers/wiki/Events-and-Listeners) page.
-```yaml
-
-### 5. Events and Listeners
-
-**Title**: Events and Listeners
-
-**Content**:
-
-```
