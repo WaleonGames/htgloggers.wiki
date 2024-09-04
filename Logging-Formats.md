@@ -15,16 +15,3 @@ This format will produce a log entry like:
 ```yaml
 [2024-09-03 12:34:56] Player1: Hello, world!
 ```
-```yaml
-
----
-
-### Jak Utworzyć Wiki na GitHubie?
-
-1. Przejdź do repozytorium `HTGLoggers` na GitHubie.
-2. Kliknij na zakładkę "Wiki".
-3. Kliknij "New Page" i wprowadź nazwę oraz treść każdej strony zgodnie z powyższymi sekcjami.
-4. Zapisz każdą stronę klikając "Save Page".
-
-Teraz masz gotową dokumentację Wiki dla swojego pluginu `HTGLoggers`!
-```
