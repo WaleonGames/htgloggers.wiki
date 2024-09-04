@@ -21,12 +21,3 @@ public class ExampleListener implements Listener {
 }
 
 ```
-```yaml
-
-### 6. Logging Formats
-
-**Title**: Logging Formats
-
-**Content**:
-
-```
