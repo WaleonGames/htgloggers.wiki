@@ -19,6 +19,6 @@ To get started with HTGLoggers, please refer to the [Installer](installator) sec
 
 For more advanced usage, check the [API](api) section where you can learn about creating log files and managing logs.
 
-For configuration details, visit the [Config](config) section.
+For configuration details, visit the [Configuration](configuration) section.
 
 If you have any questions or need support, feel free to check the [Q&A](q&a) section or reach out via the [Support](support) section.
