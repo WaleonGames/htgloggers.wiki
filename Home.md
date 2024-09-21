@@ -1,12 +1,24 @@
-# Welcome to the HTGLoggers Wiki
+# HTGLoggers Wiki
 
-HTGLoggers is a robust logging plugin for Minecraft servers running on Bukkit/Spigot/Paper. It provides flexible and customizable logging for various server events, allowing server administrators to keep track of player activities, commands, and other important events.
+Welcome to the HTGLoggers wiki! This documentation aims to provide you with all the necessary information to effectively use and implement the HTGLoggers plugin in your projects.
 
-This wiki provides detailed information on how to install, configure, and use HTGLoggers, as well as how to integrate it with other plugins.
+## Overview
+
+HTGLoggers is a powerful logging plugin designed for Minecraft servers. It allows you to log important events, manage logs efficiently, and integrate with other plugins seamlessly.
 
 ## Features
-- Player join and quit logging
-- Chat and command logging
-- API for other plugins to log custom events
-- Flexible configuration with customizable log formats
-- Easy integration with external systems
+
+- Easy-to-use API for logging events
+- Custom log file creation
+- Integration with other plugins
+- User-friendly configuration options
+
+## Getting Started
+
+To get started with HTGLoggers, please refer to the [Installer](installator) section for installation instructions.
+
+For more advanced usage, check the [API](api) section where you can learn about creating log files and managing logs.
+
+For configuration details, visit the [Config](config) section.
+
+If you have any questions or need support, feel free to check the [Q&A](q&a) section or reach out via the [Support](support) section.
