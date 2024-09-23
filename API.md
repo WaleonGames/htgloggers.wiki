@@ -24,6 +24,7 @@ To use the HTGLoggers API in your project, add the following to your `pom.xml` t
     </dependency>
 </dependencies>
 ```
+_Ensure you replace latest-version with the actual version of HTGLoggers you want to use._
 
 ## `java code`
 #### Creating a Log File
