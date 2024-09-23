@@ -20,6 +20,7 @@ To use the HTGLoggers API in your project, add the following to your `pom.xml` t
         <groupId>com.github.WaleonGames</groupId>
         <artifactId>htgloggers</artifactId>
         <version>latest-version</version> <!-- Replace with the latest version -->
+        <scope>provided</scope>
     </dependency>
 </dependencies>
 ```
