@@ -24,7 +24,7 @@ To use the HTGLoggers API in your project, add the following to your `pom.xml` t
 </dependencies>
 ```
 
-## java
+## `java code`
 #### Creating a Log File
 To create a log file for your plugin, call the following method:
 
