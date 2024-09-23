@@ -3,6 +3,26 @@
 ### HTGLoggers API
 The HTGLoggers API provides a straightforward way to manage logging for your Minecraft plugins. You can create log files and save logs both in the console and in dedicated files.
 
+## `pom.xml`
+
+To use the HTGLoggers API in your project, add the following to your `pom.xml` to include it as a dependency via JitPack:
+
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+        <groupId>com.github.WaleonGames</groupId>
+        <artifactId>htgloggers</artifactId>
+        <version>latest-version</version> <!-- Replace with the latest version -->
+    </dependency>
+</dependencies>
+```
 #### Creating a Log File
 To create a log file for your plugin, call the following method:
 
