@@ -1,3 +1,7 @@
+> ⚠️ **WARNING**
+> 
+> **Configuration is no longer supported as of version 2.0.0.0**
+
 ## Config.yml
 
 Configure logging options for your plugin with the following structure:
