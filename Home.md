@@ -1,4 +1,6 @@
-
+> ⚠️ **WARNING**
+> 
+> **Plugin no support**
 
 # HTGLoggers Wiki
 
