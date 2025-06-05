@@ -1,3 +1,5 @@
+
+
 # HTGLoggers Wiki
 
 Welcome to the HTGLoggers wiki! This documentation aims to provide you with all the necessary information to effectively use and implement the HTGLoggers plugin in your projects.
